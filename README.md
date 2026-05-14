@@ -21,3 +21,5 @@ Prioridad: Alta
 Criterios de aceptación:
 - El gerente debe poder agregar, editar o eliminar películas desde el panel administrativo.
 - El sistema debe permitir modificar precios diferentes para funciones 2D y 3D.
+
+ Estado del proyecto: en desarrollo.
